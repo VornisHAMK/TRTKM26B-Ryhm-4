@@ -7,6 +7,49 @@
         <title>Löydä unelmies polkupyörä</title>
     </head>
     <body>
-        
+            <!-- NAVIGAATIO -->
+    <nav class="navbar lg:navbar-expand bg-1 fg-2" data-bs-theme="dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                Pyöräpiste
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="drawer"
+                data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-label="Avaa navigaatio">
+
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+
+            </button>
+
+            <div class="drawer drawer-end" id="mainNavigation" aria-labelledby="mainNavigationLabel">
+
+                <div class="drawer-body navbar-nav ms-auto">
+
+                    <a class="nav-link active" aria-current="page" href="#">
+                        Etusivu
+                    </a>
+
+                    <a class="nav-link" href="#production">
+                        Tuotteet
+                    </a>
+
+                    <a class="nav-link" href="#company">
+                        Yritys
+                    </a>
+
+                    <a class="nav-link" href="#contact">
+                        Yhteystiedot
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
     </body>
 </html>    
