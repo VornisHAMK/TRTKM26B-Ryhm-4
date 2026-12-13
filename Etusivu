@@ -21,12 +21,12 @@
         <!-- Omat tyylit -->
         <link rel="stylesheet" href="styles.css">
 
-        <title>Löydä unelmies polkupyörä</title>
+        <title>Pyöräpiste - Löydä unelmies polkupyörä</title>
     </head>
     <body>
         
             <!-- NAVIGAATIO -->
-    <nav class="navbar lg:navbar-expand bg-1 fg-2" data-bs-theme="dark">
+        <nav class="navbar lg:navbar-expand pyorapiste-nav" data-bs-theme="dark">
         <div class="container">
 
             <a class="navbar-brand" href="#">
@@ -70,7 +70,7 @@
     </nav>
 
     <!-- HERO-ALUE -->
-    <header class="bg-primary text-white py-5">
+    <header class="etusivu-hero text-white py-5">
 
         <div class="container py-4">
 
@@ -78,11 +78,11 @@
 
                 <div class="lg:col-7">
 
-                    <h1 class="display-4 fw-bold">
+                    <h1 class="display-4 fw-bold text-white">
                         Löydä unelmiesi pyörä
                     </h1>
 
-                    <p class="lead">
+                    <p class="lead text-white">
                         Polkupyöriä jokaiseen käyttötarkoitukseen:
                     </p>
 
@@ -100,6 +100,20 @@
         </div>
 
     </header>
+
+    <!-- Suosituimmat tuotteet -->
+    <main>
+
+        <section id="services" class="py-5">
+
+            <div class="container">
+
+                <div class="text-center mb-5 otsikko-viivoilla">
+
+                    <h2>Suosituimmat tuotteet</h2>
+
+                </div>
+
 
 
     </body>
