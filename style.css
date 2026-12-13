@@ -1,13 +1,64 @@
+
 /* Yhteiset tyylit */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d6d6d6;
+}
+
 
 /* Navigaatio */
 
+.pyorapiste-nav {
+    background-color: #464950;
+}
+
+.pyorapiste-nav .navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #eeeeee;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.pyorapiste-nav .navbar-brand img {
+    width: 40px;
+    height: auto;
+}
+
+.pyorapiste-nav .navbar-nav {
+    gap: clamp(8px, 2vw, 32px);
+}
+
+.pyorapiste-nav .nav-link {
+    color: #eeeeee;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.pyorapiste-nav .nav-link.active {
+    background-color: #19751e;
+    color: #ffffff;
+}
+
+.pyorapiste-nav .nav-link:hover {
+    background-color: #19751e;
+    color: #ffffff;
+}
+
+
 /* Etusivu */
+
 
 /* Tuotteet */
 
+
 /* Yritys */
 
+
 /* Yhteystiedot */
+
 
 /* Footer */
