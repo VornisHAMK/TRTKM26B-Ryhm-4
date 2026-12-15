@@ -1,0 +1,55 @@
+
+/* Etusivu */
+
+/* Hero-alue */
+
+.etusivu-hero {
+    background-color: var(--tummanvihrea);
+    padding: 40px 0;
+}
+
+.etusivu-hero h1 {
+    color: var(--valkoinen);
+    font-size: 52px;
+    font-weight: bold;
+}
+
+.etusivu-hero p {
+    color: var(--valkoinen);
+    font-size: 22px;
+}
+
+
+/* Tutustu tuotteisiin -painike */
+
+.etusivu-hero .btn {
+    background-color: var(--vihrea);
+    color: var(--valkoinen);
+    border: none;
+    padding: 14px 22px;
+    font-weight: bold;
+}
+
+.etusivu-hero .btn:hover {
+    background-color: var(--vihrea);
+    color: var(--valkoinen);
+}
+
+
+/* Suosituimmat tuotteet */
+
+
+
+/* Etusivun mobiilinäkymä */
+
+@media (max-width: 768px) {
+
+    .etusivu-hero h1 {
+        font-size: 36px;
+    }
+
+    .etusivu-hero p {
+        font-size: 18px;
+    }
+
+}

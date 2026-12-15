@@ -1,0 +1,22 @@
+
+/* Navigaatio */
+
+.pyorapiste-nav {
+    background-color: var(--tummanharmaa);
+}
+
+.pyorapiste-nav .navbar-brand {
+    color: var(--valkoinen);
+    font-size: 28px;
+}
+
+.pyorapiste-nav .nav-link {
+    color: var(--valkoinen);
+    font-size: 18px;
+}
+
+.pyorapiste-nav .nav-link.active,
+.pyorapiste-nav .nav-link:hover {
+    background-color: var(--vihrea);
+    color: var(--valkoinen);
+}

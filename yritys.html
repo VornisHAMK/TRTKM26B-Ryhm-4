@@ -20,7 +20,7 @@
         </script>
 
         <!-- Omat tyylit -->
-        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="css/styles.css">
 
         <title>Pyöräpiste - Yritys</title>
 
@@ -28,52 +28,20 @@
 
     <body>
 
-      
-<!-- NAVIGAATIO -->
-<nav class="pyorapiste-nav">
-
-    <div class="container">
-
-        <div class="navbar-brand">
-            <img src="images/logo.png" alt="">
-            Pyöräpiste
-        </div>
-
-        <div class="navbar-nav">
-
-            <a class="nav-link" href="Etusivu">
-                Etusivu
-            </a>
-
-            <a class="nav-link" href="tuotteet.html">
-                Tuotteet
-            </a>
-
-            <a class="nav-link active" aria-current="page" href="yritys.html">
-                Yritys
-            </a>
-
-            <a class="nav-link" href="yhteystiedot.html">
-                Yhteystiedot
-            </a>
-
-        </div>
-
-    </div>
-
-</nav>
-
-
+        <!-- NAVIGAATIO -->
+        <div id="navigation"></div>
 
 
         <!-- HERO-ALUE -->
-        <header class="yritys-hero">
+        <header class="yritys-hero position-relative overflow-hidden">
 
-            <img src="images/myymala.jpg" alt="Pyöräpisteen myymälä">
+            <img src="images/myymala.jpg"
+                class="w-100 h-100"
+                alt="Pyöräpisteen myymälä">
 
-            <div class="yritys-otsikko">
+            <div class="yritys-otsikko d-flex align-items-center">
 
-                <h1>Yritys</h1>
+                <h1 class="fw-bold m-0">Yritys</h1>
 
             </div>
 
@@ -83,47 +51,200 @@
         <main class="yritys-sisalto">
 
             <!-- PYÖRÄPISTEEN TARINA -->
-            <section class="yritys-tarina">
+            <section class="yritys-tarina py-4 px-4">
 
-                <div class="yritys-tarina-teksti">
+                <div class="row align-items-center g-4">
 
-                    <h2>Pyöräpisteen tarina</h2>
+                    <div class="col-12 md:col-8">
 
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                    Fusce eu gravida eros.
-                </p>
+                        <h2 class="mb-4">Pyöräpisteen tarina</h2>
 
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                    Aliquam maximus nunc faucibus lacus.
-                </p>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Fusce eu gravida eros. Lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit, sed do eiusmod tempor
+                            incididunt ut labore et dolore magna aliqua.
+                            Ut enim ad minim veniam, quis nostrud exercitation
+                            ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                        </p>
+
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Aliquam maximus nunc faucibus lacus. Lorem ipsum dolor
+                            sit amet, consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt ut labore et dolore magna aliqua.
+                            Ut enim ad minim veniam, quis nostrud exercitation
+                            ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                        </p>
+
+                    </div>
+
+                    <div class="col-12 md:col-4">
+
+                        <img src="images/tyontekija.jpg"
+                            class="img-fluid w-100 rounded-3"
+                            alt="Pyöräpisteen työntekijä">
+
+                    </div>
 
                 </div>
 
-                <img src="images/tyontekija.jpg"
-                    alt="Pyöräpisteen työntekijä">
+            </section>
+
+
+            <!-- TUTUSTU TIIMIIMME -->
+            <section class="yritys-tiimi py-4 px-4">
+
+                <div class="otsikko-viivoilla mb-4">
+
+                    <h2 class="fw-bold">Tutustu tiimiimme</h2>
+
+                </div>
+
+                <div class="row row-cols-1 md:row-cols-2 lg:row-cols-3 g-3">
+
+                    <!-- Työntekijä 1 -->
+                    <div class="col">
+
+                        <article class="card tiimi-kortti h-100 rounded-3 shadow-sm border-0">
+
+                            <div class="card-body d-flex flex-row align-items-center gap-3">
+
+                                <img src="images/laura.png"
+                                    class="tiimi-kuva"
+                                    alt="Laura Mäkinen">
+
+                                <div class="tiimi-teksti">
+
+                                    <h3 class="fw-bold mb-2">
+                                        Laura Mäkinen
+                                    </h3>
+
+                                    <h4 class="tiimi-ammatti fw-bold rounded px-2 py-1">
+                                        Pyörähuoltaja
+                                    </h4>
+
+                                    <p class="mb-0">
+                                        Lorem ipsum dolor sit amet, consectetur
+                                        adipiscing elit. Praesent volutpat nunc
+                                        vitae lorem, quis mollis turpis.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- Työntekijä 2 -->
+                    <div class="col">
+
+                        <article class="card tiimi-kortti h-100 rounded-3 shadow-sm border-0">
+
+                            <div class="card-body d-flex flex-row align-items-center gap-3">
+
+                                <img src="images/mikko.png"
+                                    class="tiimi-kuva"
+                                    alt="Mikko Korhonen">
+
+                                <div class="tiimi-teksti">
+
+                                    <h3 class="fw-bold mb-2">
+                                        Mikko Korhonen
+                                    </h3>
+
+                                    <h4 class="tiimi-ammatti fw-bold rounded px-2 py-1">
+                                        Myymälävastaava
+                                    </h4>
+
+                                    <p class="mb-0">
+                                        Donec ipsum tellus, consectetur adipiscing
+                                        elit. Nullam faucibus fermentum lacus,
+                                        eget viverra metus.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- Työntekijä 3 -->
+                    <div class="col">
+
+                        <article class="card tiimi-kortti h-100 rounded-3 shadow-sm border-0">
+
+                            <div class="card-body d-flex flex-row align-items-center gap-3">
+
+                                <img src="images/janne.png"
+                                    class="tiimi-kuva"
+                                    alt="Janne Lehtinen">
+
+                                <div class="tiimi-teksti">
+
+                                    <h3 class="fw-bold mb-2">
+                                        Janne Lehtinen
+                                    </h3>
+
+                                    <h4 class="tiimi-ammatti fw-bold rounded px-2 py-1">
+                                        Asiantuntija
+                                    </h4>
+
+                                    <p class="mb-0">
+                                        Vivamus commodo dolor sit amet,
+                                        consectetur adipiscing elit. Fusce
+                                        tristique felis at lacus tincidunt.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
 
             </section>
 
 
             <!-- PALVELUMME -->
-            <section class="yritys-palvelut">
+            <section class="yritys-palvelut py-4 px-4">
 
-                <img src="images/huolto.jpg"
-                    alt="Polkupyörän huoltaminen">
+                <div class="row align-items-center g-4">
 
-                <h2>Palvelumme</h2>
+                    <div class="col-12 md:col-4">
 
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                    Fusce eu gravida eros.
-                </p>
+                        <img src="images/huolto.jpg"
+                            class="w-100 rounded-3"
+                            alt="Polkupyörän huoltaminen">
 
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                    Aliquam maximus nunc faucibus lacus.
-                </p>
+                    </div>
+
+                    <div class="col-12 md:col-8">
+
+                        <h2 class="mb-3">Palvelumme</h2>
+
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Fusce eu gravida eros.
+                        </p>
+
+                        <p class="mb-0">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Aliquam maximus nunc faucibus lacus.
+                        </p>
+
+                    </div>
+
+                </div>
 
             </section>
 
@@ -131,15 +252,12 @@
 
 
         <!-- FOOTER -->
-        <footer class="yritys-footer">
-
-            <p>&copy; Pyöräpiste</p>
-
-        </footer>
+        <div id="footer"></div>
 
 
+        <!-- JavaScript -->
+        <script src="script.js"></script>
 
     </body>
 
 </html>
-

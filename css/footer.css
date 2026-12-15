@@ -1,0 +1,26 @@
+
+/* Footer */
+
+.sivusto-footer {
+    background-color: var(--tumma);
+    color: var(--valkoinen);
+}
+
+.footer-otsikko {
+    min-height: 60px;
+}
+
+.footer-otsikko img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.sivusto-footer h2 {
+    font-size: 24px;
+    color: var(--valkoinen);
+}
+
+.footer-alaosa {
+    border-top: 1px solid var(--tummanvihrea);
+}

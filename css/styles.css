@@ -1,0 +1,64 @@
+
+/* CSS-tiedostojen linkitykset */
+
+@import url("nav.css");
+@import url("etusivu.css");
+@import url("tuotteet.css");
+@import url("yritys.css");
+@import url("yhteystiedot.css");
+@import url("footer.css");
+
+
+/* Yhteiset värimuuttujat */
+
+:root {
+    --tummanvihrea: #415341;
+    --vihrea: #177721;
+    --valkoinen: #FFFFFF;
+    --tummanharmaa: #474A51;
+    --metsanvihrea: #2B6035;
+    --tumma: #1B211B;
+    --vaaleanharmaa: #D6D6D6;
+}
+
+
+/* Elementtien koon määrittely */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* Yhteiset tyylit */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--vaaleanharmaa);
+    color: var(--tumma);
+}
+
+
+/* Otsikot koristeviivoilla */
+
+.otsikko-viivoilla {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.otsikko-viivoilla::before,
+.otsikko-viivoilla::after {
+    content: "";
+    flex: 1;
+    height: 3px;
+    background-color: var(--metsanvihrea);
+}
+
+.otsikko-viivoilla h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: normal;
+    white-space: nowrap;
+}

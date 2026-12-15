@@ -2,7 +2,7 @@
 <html lang="fi">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Suomen suosituin polkupyörien verkkokauppa!"
 
         <!-- Bootstrap JavaScript -->
@@ -19,55 +19,14 @@
         </script>
 
         <!-- Omat tyylit -->
-        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="css/styles.css">
 
         <title>Pyöräpiste - Löydä unelmies polkupyörä</title>
     </head>
     <body>
         
-            <!-- NAVIGAATIO -->
-        <nav class="navbar lg:navbar-expand pyorapiste-nav" data-bs-theme="dark">
-        <div class="container">
-
-            <a class="navbar-brand" href="#">
-                Pyöräpiste
-            </a>
-
-            <button class="navbar-toggler"
-                type="button"
-                data-bs-toggle="drawer"
-                data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-label="Avaa navigaatio">
-
-                <span class="navbar-toggler-icon" aria-hidden="true"></span>
-
-            </button>
-
-            <div class="drawer drawer-end" id="mainNavigation" aria-labelledby="mainNavigationLabel">
-
-                <div class="drawer-body navbar-nav ms-auto">
-
-                    <a class="nav-link active" aria-current="page" href="#">
-                        Etusivu
-                    </a>
-
-                    <a class="nav-link" href="#production">
-                        Tuotteet
-                    </a>
-
-                    <a class="nav-link" href="#company">
-                        Yritys
-                    </a>
-
-                    <a class="nav-link" href="#contact">
-                        Yhteystiedot
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-    </nav>
+    <!-- NAVIGAATIO -->
+        <div id="navigation"></div>
 
     <!-- HERO-ALUE -->
     <header class="etusivu-hero text-white py-5">

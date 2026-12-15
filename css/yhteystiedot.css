@@ -1,0 +1,126 @@
+
+/* Yhteystiedot */
+
+/* Hero-alue */
+
+.yhteystiedot-hero {
+    display: flex;
+    align-items: center;
+    background-color: var(--tummanvihrea);
+}
+
+.yhteystiedot-otsikko {
+    width: 40%;
+    padding: 30px 3%;
+}
+
+.yhteystiedot-otsikko h1 {
+    color: var(--valkoinen);
+    font-size: 52px;
+    font-weight: bold;
+}
+
+.yhteystiedot-otsikko p {
+    color: var(--valkoinen);
+    font-size: 22px;
+}
+
+.yhteystiedot-hero img {
+    width: 60%;
+    height: 250px;
+    object-fit: cover;
+}
+
+
+/* Yhteystietojen sisältö */
+
+.yhteystiedot-sisalto {
+    padding: 30px 3%;
+}
+
+
+/* Yhteystietolaatikot */
+
+.yhteystiedot-laatikot {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.yhteystiedot-kortti {
+    flex: 1;
+    background-color: var(--valkoinen);
+    padding: 25px;
+}
+
+.yhteystiedot-kortti h3 {
+    color: var(--metsanvihrea);
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.yhteystiedot-kortti p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+/* Yhteydenottolomake */
+
+.yhteystiedot-lomake {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.yhteystiedot-lomake label {
+    font-size: 16px;
+}
+
+.yhteystiedot-lomake .btn {
+    background-color: var(--vihrea);
+    color: var(--valkoinen);
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    align-self: flex-end;
+}
+
+.yhteystiedot-lomake .form-control {
+    background-color: var(--valkoinen);
+    color: var(--tumma);
+    border: 1px solid var(--vaaleanharmaa);
+    border-radius: 4px;
+}
+
+/* Yhteystiedot mobiililaitteilla */
+
+@media (max-width: 768px) {
+
+    .yhteystiedot-hero {
+        flex-direction: column;
+    }
+
+    .yhteystiedot-otsikko {
+        width: 100%;
+    }
+
+    .yhteystiedot-otsikko h1 {
+        font-size: 36px;
+    }
+
+    .yhteystiedot-otsikko p {
+        font-size: 18px;
+    }
+
+    .yhteystiedot-hero img {
+        width: 100%;
+        height: auto;
+    }
+
+    .yhteystiedot-laatikot {
+        flex-direction: column;
+    }
+
+}
