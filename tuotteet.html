@@ -1,1 +1,179 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+        crossorigin="anonymous">
+
+    <!-- Bootstrap JavaScript -->
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+
+    <!-- Omat tyylit -->
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Pyöräpiste - Tuotteet</title>
+</head>
+<body>
+    <!-- NAVIGAATIO -->
+    <div id="navigation"></div>
+
+    <!-- HERO-ALUE -->
+    <header class="tuotteet-hero">
+        <div class="row g-0 align-items-center">
+            <div class="col-12 md:col-7 p-4">
+                <h1 class="fw-bold">Tuotteet</h1>
+                <p class="mb-0">Laaja valikoima polkupyöriä eri tarpeisiin – kaupungille, maastoon ja vapaa-aikaan.</p>
+            </div>
+            <div class="col-12 md:col-5">
+                <img src="images/yhteystiedot.png" class="w-100" alt="Polkupyöriä metsässä">
+            </div>
+        </div>
+    </header>
+
+    <!-- POLKUPYÖRÄVALIKOIMA -->
+    <main class="tuotteet-sisalto py-4">
+        <div class="container">
+            <div class="otsikko-viivoilla mb-4">
+                <h2>Polkupyörävalikoima</h2>
+            </div>
+
+            <div class="row row-cols-1 sm:row-cols-2 lg:row-cols-4 g-3">
+
+                <!-- Maastopyörä -->
+                <div class="col">
+                    <article class="card tuote-kortti h-100 rounded-0 border-0">
+                        <img src="images/maastopyora.png" class="card-img-top rounded-0" alt="Maastopyörä">
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                                <h3 class="fw-bold m-0">Maastopyörä</h3>
+                                <span class="tuote-hinta fw-bold">599 €</span>
+                            </div>
+                            <p>Kestävä ja monipuolinen pyörä vaativaan maastoon.</p>
+                            <span class="btn tuote-painike fw-bold mt-auto align-self-start rounded-0">Tutustu tuotteeseen ›</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Kaupunkipyörä -->
+                <div class="col">
+                    <article class="card tuote-kortti h-100 rounded-0 border-0">
+                        <img src="images/kaupunkipyora.png" class="card-img-top rounded-0" alt="Kaupunkipyörä">
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                                <h3 class="fw-bold m-0">Kaupunkipyörä</h3>
+                                <span class="tuote-hinta fw-bold">399 €</span>
+                            </div>
+                            <p>Mukava ja tyylikäs pyörä kaupunkiliikenteeseen.</p>
+                            <span class="btn tuote-painike fw-bold mt-auto align-self-start rounded-0">Tutustu tuotteeseen ›</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Sähköpyörä -->
+                <div class="col">
+                    <article class="card tuote-kortti h-100 rounded-0 border-0">
+                        <img src="images/sahkopyora.png" class="card-img-top rounded-0" alt="Sähköpyörä">
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                                <h3 class="fw-bold m-0">Sähköpyörä</h3>
+                                <span class="tuote-hinta fw-bold">1 499 €</span>
+                            </div>
+                            <p>Tehokas sähköpyörä, joka tekee matkoista vaivattomia.</p>
+                            <span class="btn tuote-painike fw-bold mt-auto align-self-start rounded-0">Tutustu tuotteeseen ›</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Maantiepyörä -->
+                <div class="col">
+                    <article class="card tuote-kortti h-100 rounded-0 border-0">
+                        <img src="images/maantiepyora.png" class="card-img-top rounded-0" alt="Maantiepyörä">
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                                <h3 class="fw-bold m-0">Maantiepyörä</h3>
+                                <span class="tuote-hinta fw-bold">899 €</span>
+                            </div>
+                            <p>Nopea ja kevyt valinta maantieajoon.</p>
+                            <span class="btn tuote-painike fw-bold mt-auto align-self-start rounded-0">Tutustu tuotteeseen ›</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Hybridipyörä -->
+                <div class="col">
+                    <article class="card tuote-kortti h-100 rounded-0 border-0">
+                        <img src="images/hybridipyora.png" class="card-img-top rounded-0" alt="Hybridipyörä">
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                                <h3 class="fw-bold m-0">Hybridipyörä</h3>
+                                <span class="tuote-hinta fw-bold">549 €</span>
+                            </div>
+                            <p>Monikäyttöinen pyörä niin arkeen kuin retkille.</p>
+                            <span class="btn tuote-painike fw-bold mt-auto align-self-start rounded-0">Tutustu tuotteeseen ›</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Lastenpyörä -->
+                <div class="col">
+                    <article class="card tuote-kortti h-100 rounded-0 border-0">
+                        <img src="images/lastenpyora.png" class="card-img-top rounded-0" alt="Lastenpyörä">
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                                <h3 class="fw-bold m-0">Lastenpyörä</h3>
+                                <span class="tuote-hinta fw-bold">199 €</span>
+                            </div>
+                            <p>Turvallinen ja hauska pyörä nuoremmille pyöräilijöille.</p>
+                            <span class="btn tuote-painike fw-bold mt-auto align-self-start rounded-0">Tutustu tuotteeseen ›</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Fatbike -->
+                <div class="col">
+                    <article class="card tuote-kortti h-100 rounded-0 border-0">
+                        <img src="images/fatbike.png" class="card-img-top rounded-0" alt="Fatbike">
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                                <h3 class="fw-bold m-0">Fatbike</h3>
+                                <span class="tuote-hinta fw-bold">799 €</span>
+                            </div>
+                            <p>Tukeva pyörä ympärivuotiseen ajoon – kulkee myös lumessa ja hiekassa.</p>
+                            <span class="btn tuote-painike fw-bold mt-auto align-self-start rounded-0">Tutustu tuotteeseen ›</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- BMX-pyörä -->
+                <div class="col">
+                    <article class="card tuote-kortti h-100 rounded-0 border-0">
+                        <img src="images/bmx.png" class="card-img-top rounded-0" alt="BMX-pyörä">
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                                <h3 class="fw-bold m-0">BMX-pyörä</h3>
+                                <span class="tuote-hinta fw-bold">299 €</span>
+                            </div>
+                            <p>Ketterä ja kestävä pyörä temppuiluun ja ajeluun.</p>
+                            <span class="btn tuote-painike fw-bold mt-auto align-self-start rounded-0">Tutustu tuotteeseen ›</span>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
