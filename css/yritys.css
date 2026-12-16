@@ -104,6 +104,18 @@
     font-size: 15px;
 }
 
+/* Ota yhteyttä -painike */
+
+.yritys-painike {
+    background-color: var(--vihrea);
+    color: var(--valkoinen);
+    border: none;
+}
+
+.yritys-painike:hover {
+    background-color: var(--metsanvihrea);
+    color: var(--valkoinen);
+}
 
 /* Palvelumme-kuva */
 
