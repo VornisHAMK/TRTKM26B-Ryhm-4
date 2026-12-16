@@ -1,22 +1,25 @@
 
 /* Etusivu */
 
+
 /* Hero-alue */
 
 .etusivu-hero {
     background-color: var(--tummanvihrea);
-    padding: 40px 0;
+    color: var(--valkoinen);
 }
 
 .etusivu-hero h1 {
-    color: var(--valkoinen);
-    font-size: 52px;
-    font-weight: bold;
+    font-size: clamp(36px, 4vw, 52px);
 }
 
 .etusivu-hero p {
-    color: var(--valkoinen);
-    font-size: 22px;
+    font-size: clamp(18px, 2vw, 22px);
+}
+
+.etusivu-hero img {
+    height: 280px;
+    object-fit: cover;
 }
 
 
@@ -26,30 +29,56 @@
     background-color: var(--vihrea);
     color: var(--valkoinen);
     border: none;
-    padding: 14px 22px;
-    font-weight: bold;
 }
 
 .etusivu-hero .btn:hover {
-    background-color: var(--vihrea);
+    background-color: var(--metsanvihrea);
     color: var(--valkoinen);
 }
 
 
 /* Suosituimmat tuotteet */
 
+.etusivu-tuotteet {
+    background-color: var(--vaaleanharmaa);
+}
 
+.etusivu-tuotteet .otsikko-viivoilla h2 {
+    white-space: normal;
+    text-align: center;
+}
 
 /* Etusivun mobiilinäkymä */
 
-@media (max-width: 768px) {
+@media (max-width: 575px) {
+
+    .etusivu-hero {
+        text-align: center;
+    }
 
     .etusivu-hero h1 {
-        font-size: 36px;
+        font-size: 32px;
     }
 
     .etusivu-hero p {
         font-size: 18px;
+    }
+
+    .etusivu-hero img {
+        height: 200px;
+    }
+
+    .etusivu-hero .btn {
+        width: 100%;
+    }
+
+    .etusivu-tuotteet .otsikko-viivoilla {
+        gap: 12px;
+    }
+
+    .etusivu-tuotteet .otsikko-viivoilla h2 {
+        font-size: 24px;
+        text-align: center;
     }
 
 }
