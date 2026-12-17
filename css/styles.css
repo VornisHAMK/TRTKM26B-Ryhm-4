@@ -62,3 +62,40 @@ body {
     font-weight: normal;
     white-space: nowrap;
 }
+/* Yhteinen hero-alue reunakuvalla */
+
+.hero-reunakuva {
+    position: relative;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-reunakuva .hero-kuva {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* Yhteinen hero-alue mobiililaitteilla */
+
+@media (max-width: 991px) {
+
+    .hero-reunakuva {
+        flex-direction: column;
+        align-items: stretch;
+        min-height: 0;
+    }
+
+    .hero-reunakuva .hero-kuva {
+        position: static;
+        width: 100%;
+        height: 200px;
+    }
+
+}
