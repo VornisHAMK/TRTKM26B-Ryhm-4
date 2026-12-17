@@ -15,12 +15,6 @@
     font-size: 20px;
 }
 
-.tuotteet-hero img {
-    display: block;
-    height: 280px;
-    object-fit: cover;
-}
-
 /* Tuotevalikoima */
 .tuotteet-sisalto .otsikko-viivoilla h2 {
     white-space: normal;
