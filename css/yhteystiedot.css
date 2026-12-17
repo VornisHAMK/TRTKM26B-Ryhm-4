@@ -109,6 +109,27 @@
 
 @media (max-width: 575px) {
 
+    .yhteystiedot-hero {
+        flex-direction: column;
+    }
+
+    .yhteystiedot-otsikko {
+        width: 100%;
+    }
+
+    .yhteystiedot-otsikko h1 {
+        font-size: 36px;
+    }
+
+    .yhteystiedot-otsikko p {
+        font-size: 18px;
+    }
+
+    .yhteystiedot-hero img {
+        width: 100%;
+        height: auto;
+    }
+
     .yhteystiedot-sisalto {
         padding: 20px 12px;
     }
