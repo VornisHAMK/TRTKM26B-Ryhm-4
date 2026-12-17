@@ -94,6 +94,17 @@
     border-radius: 4px;
 }
 
+/* Yhteystiedot tabletilla */
+
+@media (min-width: 576px) and (max-width: 991px) {
+    .yhteystiedot-laatikot {
+        flex-wrap: wrap;
+    }
+    .yhteystiedot-kortti:last-child {
+        flex: 0 0 100%;
+    }
+}
+
 /* Yhteystiedot mobiililaitteilla */
 
 @media (max-width: 575px) {
@@ -103,6 +114,7 @@
     }
 
     .yhteystiedot-laatikot {
+        flex-direction: column;
         width: 100%;
         min-width: 0;
     }
